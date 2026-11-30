@@ -102,4 +102,5 @@ Either way, collect your first 50 product reviews first: without them, no tool w
 
 ## Related reading
 
+- [Customer reviews on your store: what French law requires](/en/reviews/online-reviews-legal-requirements-france-ecommerce/)
 - [llms.txt on Shopify: your store already has one, should you pay for an app?](/en/ai-visibility/llms-txt-shopify-app-or-native/)

@@ -89,4 +89,5 @@ Pour d'autres options (Judge.me, Loox, Okendo, Yotpo), voir notre comparatif des
 
 ## À lire aussi
 
+- [Avis clients sur ta boutique : ce que la loi française impose](/avis-clients/avis-clients-obligations-legales-boutique-en-ligne/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)
