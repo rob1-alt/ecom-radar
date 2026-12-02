@@ -101,6 +101,7 @@ Shopify facture des frais de transaction supplémentaires quand tu n'utilises pa
 
 ## À lire aussi
 
+- [Accepter Wero sur ta boutique en ligne : frais et prestataires compatibles (décembre 2026)](/paiement/accepter-wero-boutique-en-ligne-frais/)
 - [Les 5 meilleures solutions de paiement pour l'e-commerce en 2026](/paiement/meilleures-solutions-paiement-ecommerce/)
 - [Litige carte (chargeback) : combien ça coûte avec Stripe, Shopify Payments, PayPal et Mollie ?](/paiement/cout-litige-carte-stripe-shopify-paypal-mollie/)
 - [Alma vs Klarna : quel paiement en plusieurs fois choisir ?](/paiement/alma-vs-klarna/)
