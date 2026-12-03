@@ -92,3 +92,4 @@ For a store sending 20,000 emails a month with automated flows, Standard applies
 - [Klaviyo vs Brevo: which should an e-commerce store choose?](/en/email-marketing/klaviyo-vs-brevo/)
 - [Omnisend review: pricing, features and alternatives](/en/email-marketing/omnisend-review-pricing/)
 - [4 Klaviyo alternatives: pricing and billing models](/en/email-marketing/klaviyo-alternatives/)
+- [Shopify Email (Shopify Messaging): what it really costs vs Brevo, Klaviyo and Omnisend](/en/email-marketing/shopify-email-pricing-limits-vs-klaviyo-brevo/)

@@ -20,6 +20,7 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Klaviyo: { domain: "klaviyo.com", url: "https://www.klaviyo.com" },
   Brevo: { domain: "brevo.com", url: "https://www.brevo.com" },
   Omnisend: { domain: "omnisend.com", url: "https://www.omnisend.com" },
+  "Shopify Messaging": { domain: "shopify.com", url: "https://apps.shopify.com/shopify-messaging" },
   Splio: { domain: "splio.com", url: "https://splio.com" },
   Mailchimp: { domain: "mailchimp.com", url: "https://mailchimp.com" },
   Gorgias: { domain: "gorgias.com", url: "https://www.gorgias.com" },

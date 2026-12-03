@@ -86,3 +86,4 @@ Compare the free plans. **Klaviyo**, **Omnisend** and **Mailchimp** all stop at 
 - [Klaviyo vs Brevo: which one should you choose for ecommerce?](/en/email-marketing/klaviyo-vs-brevo/)
 - [How much does Klaviyo really cost at 25,000 contacts?](/en/email-marketing/klaviyo-cost-25000-contacts/)
 - [4 Klaviyo alternatives: pricing and billing models](/en/email-marketing/klaviyo-alternatives/)
+- [Shopify Email (Shopify Messaging): what it really costs vs Brevo, Klaviyo and Omnisend](/en/email-marketing/shopify-email-pricing-limits-vs-klaviyo-brevo/)
