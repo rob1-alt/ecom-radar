@@ -89,6 +89,7 @@ A multi-carrier tool can also serve as a benchmark: see [Sendcloud vs Boxtal](/e
 
 ## Related reading
 
+- [Colissimo online or a business contract: which is cheaper in 2026?](/en/shipping/colissimo-business-contract-vs-online-rates-2026/)
 - [Colissimo to Europe: 2026 and 2027 rates](/en/shipping/colissimo-international-rates-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/en/shipping/sendcloud-vs-boxtal/)
 - [The 3 best e-commerce shipping tools in France](/en/shipping/best-ecommerce-shipping-software/)

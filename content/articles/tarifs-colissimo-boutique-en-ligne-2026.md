@@ -89,6 +89,7 @@ Un outil multi-transporteurs peut aussi servir de comparaison : voir [Sendcloud 
 
 ## À lire aussi
 
+- [Colissimo en ligne ou contrat entreprise : lequel coûte le moins cher en 2026 ?](/logistique/colissimo-contrat-entreprise-vs-en-ligne-tarifs-2026/)
 - [Colissimo vers l'Europe : tarifs 2026 et 2027](/logistique/colissimo-international-tarifs-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)
 - [Les 3 meilleurs outils d'expédition pour l'e-commerce en France](/logistique/meilleurs-outils-expedition-ecommerce/)
