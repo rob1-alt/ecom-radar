@@ -89,5 +89,6 @@ Pour d'autres options, vois notre comparatif des [meilleurs outils de retours po
 
 ## À lire aussi
 
+- [Alternatives à Loop Returns : 5 apps de retours Shopify moins chères](/retours-sav/alternatives-loop-returns/)
 - [Comment réduire le taux de retour d'une boutique en ligne](/retours-sav/reduire-taux-de-retour/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)

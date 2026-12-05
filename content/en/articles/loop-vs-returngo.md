@@ -91,5 +91,6 @@ For more options, see our comparison of the [best Shopify returns apps](/en/retu
 
 ## Related reading
 
+- [Loop Returns alternatives: 5 cheaper Shopify returns apps](/en/returns-support/loop-returns-alternatives/)
 - [How to reduce your online store's return rate](/en/returns-support/reduce-ecommerce-return-rate/)
 - [Sendcloud vs Boxtal](/en/shipping/sendcloud-vs-boxtal/)
