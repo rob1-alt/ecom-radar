@@ -72,6 +72,11 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   "LLMs.txt AI Optimizer": { domain: "apps.shopify.com", url: "https://apps.shopify.com/llms-txt-4" },
   "LLMs.txt Generator by Bouquet": { domain: "apps.shopify.com", url: "https://apps.shopify.com/bouquet-llms-text-generator" },
   "LLM Core": { domain: "apps.shopify.com", url: "https://apps.shopify.com/llm-core-llms-txt" },
+  Pricefy: { domain: "pricefy.io", url: "https://www.pricefy.io" },
+  Prisync: { domain: "prisync.com", url: "https://prisync.com" },
+  Price2Spy: { domain: "price2spy.com", url: "https://www.price2spy.com" },
+  "Google Merchant Center": { domain: "google.com", url: "https://www.google.com/retail/solutions/merchant-center/" },
+  Netrivals: { domain: "lengow.com", url: "https://www.lengow.com/fr/solutions/netrivals/veille-tarifaire-concurrentielle/" },
 };
 
 export function logoUrl(name: string) {

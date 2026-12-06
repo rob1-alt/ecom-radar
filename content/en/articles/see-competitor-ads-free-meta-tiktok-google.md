@@ -95,3 +95,7 @@ Free libraries show the ads of an advertiser you already know, one platform at a
 - You're looking for products or brands you don't know yet: a paid tool like **TrendTrack**.
 
 For the full method (store, ads, emails, traffic), follow our guide to [analyze a competitor's Shopify store in 30 minutes](/en/competitor-intel/analyze-competitor-shopify-store/).
+
+## Related reading
+
+- [Monitoring competitor prices: Prisync, Price2Spy, Pricefy or Google Merchant Center?](/en/competitor-intel/competitor-price-monitoring-prisync-price2spy-pricefy/)

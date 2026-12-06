@@ -94,3 +94,7 @@ Les bibliothèques gratuites montrent les pubs d'un annonceur que tu connais dé
 - Tu cherches des produits ou des marques que tu ne connais pas : un outil payant comme **TrendTrack**.
 
 Pour la méthode complète (boutique, pubs, emails, trafic), suis notre guide pour [analyser une boutique Shopify concurrente en 30 minutes](/veille/analyser-boutique-shopify-concurrente/).
+
+## À lire aussi
+
+- [Surveiller les prix de ses concurrents : Prisync, Price2Spy, Pricefy ou Google Merchant Center ?](/veille/veille-prix-concurrents-prisync-price2spy-pricefy/)

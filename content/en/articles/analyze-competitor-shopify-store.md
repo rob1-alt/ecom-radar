@@ -58,3 +58,7 @@ Sign up for the newsletter and add a product to your cart without buying. You'll
 | How does it bring them back? | Email flows + installed loyalty apps |
 
 To compare the tools in detail, see our roundup of the [best Shopify spy tools](/en/competitor-intel/best-shopify-spy-tools/) and the [TrendTrack vs Minea](/en/competitor-intel/trendtrack-vs-minea/) head-to-head.
+
+## Related reading
+
+- [Monitoring competitor prices: Prisync, Price2Spy, Pricefy or Google Merchant Center?](/en/competitor-intel/competitor-price-monitoring-prisync-price2spy-pricefy/)

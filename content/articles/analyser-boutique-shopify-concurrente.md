@@ -56,3 +56,7 @@ Inscris-toi à la newsletter et ajoute un produit au panier sans acheter. Tu rec
 | Comment elle les fait revenir ? | Flows d'emails + applications de fidélité installées |
 
 Pour comparer les outils en détail, vois notre sélection des [meilleurs outils pour espionner les boutiques Shopify](/veille/meilleurs-outils-espionner-boutiques-shopify/) et le face-à-face [TrendTrack vs Minea](/veille/trendtrack-vs-minea/).
+
+## À lire aussi
+
+- [Surveiller les prix de ses concurrents : Prisync, Price2Spy, Pricefy ou Google Merchant Center ?](/veille/veille-prix-concurrents-prisync-price2spy-pricefy/)
