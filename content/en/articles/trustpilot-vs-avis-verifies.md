@@ -91,5 +91,6 @@ For other options (Judge.me, Loox, Okendo, Yotpo), see our roundup of the [best 
 
 ## Related reading
 
+- [Avis Vérifiés alternatives on Shopify: 4 solutions compared (December 2026 pricing)](/en/reviews/avis-verifies-alternatives-shopify-pricing/)
 - [Customer reviews on your store: what French law requires](/en/reviews/online-reviews-legal-requirements-france-ecommerce/)
 - [Google Shopping star ratings: how to get them and what it costs](/en/reviews/google-shopping-star-ratings/)

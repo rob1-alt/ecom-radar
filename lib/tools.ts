@@ -16,6 +16,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Loox: { domain: "loox.io", url: "https://loox.io" },
   Okendo: { domain: "okendo.io", url: "https://okendo.io" },
   Trustpilot: { domain: "trustpilot.com", url: "https://www.trustpilot.com" },
+  "Société des Avis Garantis": { domain: "societe-des-avis-garantis.fr", url: "https://www.societe-des-avis-garantis.fr" },
+  "Trusted Shops": { domain: "trustedshops.com", url: "https://business.trustedshops.com" },
   Yotpo: { domain: "yotpo.com", url: "https://www.yotpo.com" },
   Klaviyo: { domain: "klaviyo.com", url: "https://www.klaviyo.com" },
   Brevo: { domain: "brevo.com", url: "https://www.brevo.com" },

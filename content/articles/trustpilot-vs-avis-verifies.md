@@ -89,5 +89,6 @@ Pour d'autres options (Judge.me, Loox, Okendo, Yotpo), voir notre comparatif des
 
 ## À lire aussi
 
+- [Alternatives à Avis Vérifiés sur Shopify : 4 solutions comparées (prix décembre 2026)](/avis-clients/alternatives-avis-verifies-shopify-prix/)
 - [Avis clients sur ta boutique : ce que la loi française impose](/avis-clients/avis-clients-obligations-legales-boutique-en-ligne/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)
