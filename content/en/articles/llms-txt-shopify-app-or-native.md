@@ -122,3 +122,4 @@ To see how your competitors do it, follow our method to [analyze a competitor's 
 
 - [The best GEO tools for e-commerce in 2026](/en/ai-visibility/best-geo-tools-ecommerce/)
 - [Google Shopping star ratings: how to get them and what it costs](/en/reviews/google-shopping-star-ratings/)
+- [AI crawlers and your online store: which ones should robots.txt block?](/en/ai-visibility/ai-crawlers-online-store-gptbot-claudebot-block/)

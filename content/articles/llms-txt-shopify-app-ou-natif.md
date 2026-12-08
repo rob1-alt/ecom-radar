@@ -121,3 +121,4 @@ Pour voir comment tes concurrents s'y prennent, suis notre méthode pour [analys
 
 - [Les meilleurs outils GEO pour l'e-commerce](/visibilite-ia/meilleurs-outils-geo-ecommerce/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)
+- [Robots IA et boutique en ligne : lesquels bloquer dans ton robots.txt ?](/visibilite-ia/robots-ia-boutique-en-ligne-gptbot-claudebot-bloquer/)

@@ -77,6 +77,9 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Pricefy: { domain: "pricefy.io", url: "https://www.pricefy.io" },
   Prisync: { domain: "prisync.com", url: "https://prisync.com" },
   Price2Spy: { domain: "price2spy.com", url: "https://www.price2spy.com" },
+  Shopify: { domain: "shopify.com", url: "https://www.shopify.com" },
+  Cloudflare: { domain: "cloudflare.com", url: "https://www.cloudflare.com" },
+  "Google Search Console": { domain: "google.com", url: "https://search.google.com/search-console" },
   "Google Merchant Center": { domain: "google.com", url: "https://www.google.com/retail/solutions/merchant-center/" },
   Netrivals: { domain: "lengow.com", url: "https://www.lengow.com/fr/solutions/netrivals/veille-tarifaire-concurrentielle/" },
 };

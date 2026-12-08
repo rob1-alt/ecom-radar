@@ -150,3 +150,4 @@ Pour aller plus loin, lis [notre méthodologie](/methodologie/) et le [comparati
 
 - [Comment analyser une boutique Shopify concurrente en 30 minutes](/veille/analyser-boutique-shopify-concurrente/)
 - [llms.txt sur Shopify : ta boutique en a déjà un, faut-il payer une app ?](/visibilite-ia/llms-txt-shopify-app-ou-natif/)
+- [Robots IA et boutique en ligne : lesquels bloquer dans ton robots.txt ?](/visibilite-ia/robots-ia-boutique-en-ligne-gptbot-claudebot-bloquer/)
