@@ -78,3 +78,7 @@ Avec **Gorgias**, un pic de demandes (soldes, Black Friday) fait grimper la fact
 Voir aussi notre fiche [Gorgias : prix, avis, alternatives](/retours-sav/gorgias-avis-prix/).
 
 Voir aussi : [Alternatives à Gorgias](/retours-sav/alternatives-gorgias/).
+
+## À lire aussi
+
+- [Agent IA pour le SAV : combien ça coûte ? Gorgias, Tidio, Zendesk, Intercom](/retours-sav/agent-ia-sav-ecommerce-prix-gorgias-tidio-zendesk-intercom/)

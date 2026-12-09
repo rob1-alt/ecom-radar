@@ -36,6 +36,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Freshdesk: { domain: "freshworks.com", url: "https://www.freshworks.com/freshdesk/" },
   "Help Scout": { domain: "helpscout.com", url: "https://www.helpscout.com" },
   Tidio: { domain: "tidio.com", url: "https://www.tidio.com" },
+  Intercom: { domain: "intercom.com", url: "https://www.intercom.com" },
+  "Shopify Inbox": { domain: "shopify.com", url: "https://apps.shopify.com/inbox" },
   TrendTrack: { domain: "trendtrack.io", url: "https://www.trendtrack.io" },
   Minea: { domain: "minea.com", url: "https://www.minea.com" },
   "Koala Inspector": { domain: "koala-apps.io", url: "https://koala-apps.io" },

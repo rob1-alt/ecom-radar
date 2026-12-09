@@ -80,3 +80,7 @@ With **Gorgias**, a spike in requests (sales, Black Friday) drives up your bill.
 See also our [Gorgias review: pricing, pros and cons, alternatives](/en/returns-support/gorgias-review-pricing/).
 
 See also: [Gorgias alternatives](/en/returns-support/gorgias-alternatives/).
+
+## Related reading
+
+- [AI customer service agent: what does it cost? Gorgias, Tidio, Zendesk, Intercom](/en/returns-support/ai-customer-service-agent-pricing-gorgias-tidio-zendesk-intercom/)

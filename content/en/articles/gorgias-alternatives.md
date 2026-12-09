@@ -86,3 +86,7 @@ The [Help Scout pricing page](https://www.helpscout.com/pricing/) shows Free, St
 - **You want to handle Shopify orders from the ticket, with volume-based billing:** stay with **Gorgias**.
 
 To cut ticket volume at the source, also read [how to reduce your return rate](/en/returns-support/reduce-ecommerce-return-rate/).
+
+## Related reading
+
+- [AI customer service agent: what does it cost? Gorgias, Tidio, Zendesk, Intercom](/en/returns-support/ai-customer-service-agent-pricing-gorgias-tidio-zendesk-intercom/)

@@ -85,3 +85,7 @@ Les tarifs de **Zendesk** (Suite Team 55 $, Suite Professional 115 $ en annuel) 
 - **Tu veux traiter les commandes Shopify depuis le ticket, avec facturation au volume :** reste sur **Gorgias**.
 
 Pour réduire le volume de tickets à la source, lis aussi [comment réduire le taux de retour](/retours-sav/reduire-taux-de-retour/).
+
+## À lire aussi
+
+- [Agent IA pour le SAV : combien ça coûte ? Gorgias, Tidio, Zendesk, Intercom](/retours-sav/agent-ia-sav-ecommerce-prix-gorgias-tidio-zendesk-intercom/)
