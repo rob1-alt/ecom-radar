@@ -49,6 +49,7 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Sendcloud: { domain: "sendcloud.com", url: "https://www.sendcloud.com" },
   Boxtal: { domain: "boxtal.com", url: "https://www.boxtal.com" },
   Colissimo: { domain: "laposte.fr", url: "https://www.colissimo.entreprise.laposte.fr" },
+  "Mondial Relay": { domain: "mondialrelay.fr", url: "https://www.mondialrelay.fr/solutions-professionnels/nos-offres-ecommercants" },
   Shippingbo: { domain: "shippingbo.com", url: "https://www.shippingbo.com" },
   Cubyn: { domain: "cubyn.com", url: "https://www.cubyn.com" },
   Stripe: { domain: "stripe.com", url: "https://stripe.com" },

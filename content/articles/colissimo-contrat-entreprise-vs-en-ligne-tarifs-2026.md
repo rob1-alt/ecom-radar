@@ -98,6 +98,7 @@ La grille en ligne 2027 est déjà publiée (+5,2 % à +5,6 % à domicile selon 
 
 ## À lire aussi
 
+- [Mondial Relay pro ou Colissimo en point retrait : lequel coûte le moins cher en 2026 ?](/logistique/mondial-relay-pro-vs-colissimo-point-retrait-tarifs-2026/)
 - [Tarifs Colissimo 2026 pour une boutique en ligne](/logistique/tarifs-colissimo-boutique-en-ligne-2026/)
 - [Colissimo vers l'Europe : tarifs 2026 et 2027](/logistique/colissimo-international-tarifs-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)

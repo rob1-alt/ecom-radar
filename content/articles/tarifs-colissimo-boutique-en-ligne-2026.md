@@ -89,6 +89,7 @@ Un outil multi-transporteurs peut aussi servir de comparaison : voir [Sendcloud 
 
 ## À lire aussi
 
+- [Mondial Relay pro ou Colissimo en point retrait : lequel coûte le moins cher en 2026 ?](/logistique/mondial-relay-pro-vs-colissimo-point-retrait-tarifs-2026/)
 - [Colissimo en ligne ou contrat entreprise : lequel coûte le moins cher en 2026 ?](/logistique/colissimo-contrat-entreprise-vs-en-ligne-tarifs-2026/)
 - [Colissimo vers l'Europe : tarifs 2026 et 2027](/logistique/colissimo-international-tarifs-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)

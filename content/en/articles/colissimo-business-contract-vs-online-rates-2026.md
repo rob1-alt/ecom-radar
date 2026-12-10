@@ -98,6 +98,7 @@ The 2027 online grid is already published (+5.2% to +5.6% for home delivery depe
 
 ## Related reading
 
+- [Mondial Relay for business or Colissimo pickup points: which is cheaper in 2026?](/en/shipping/mondial-relay-business-vs-colissimo-pickup-point-rates-2026/)
 - [Colissimo rates 2026 for an online store](/en/shipping/colissimo-rates-online-store-2026/)
 - [Colissimo to Europe: 2026 and 2027 rates](/en/shipping/colissimo-international-rates-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/en/shipping/sendcloud-vs-boxtal/)
