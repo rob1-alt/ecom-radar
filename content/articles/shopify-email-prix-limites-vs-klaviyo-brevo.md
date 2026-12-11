@@ -99,3 +99,4 @@ Si le SMS compte dans ta stratégie, regarde notre comparatif [du prix du SMS ma
 - [Les 5 meilleurs outils d'emailing pour Shopify en 2026](/emailing/meilleurs-outils-emailing-shopify/)
 - [Brevo : prix, plans et limites en 2026](/emailing/brevo-prix-plans-ecommerce/)
 - [SMS marketing en France : comment Brevo, Klaviyo et Omnisend le facturent](/emailing/prix-sms-marketing-france-brevo-klaviyo-omnisend/)
+- [Emailing e-commerce en France : consentement CNIL et règles Gmail, Yahoo, Outlook](/emailing/emailing-rgpd-consentement-gmail-yahoo-boutique-en-ligne/)

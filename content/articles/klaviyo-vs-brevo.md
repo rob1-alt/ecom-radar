@@ -89,3 +89,4 @@ Pour une estimation détaillée du budget Klaviyo, vois notre article sur le [co
 
 - [SMS marketing en France : comment Brevo, Klaviyo et Omnisend le facturent (2026)](/emailing/prix-sms-marketing-france-brevo-klaviyo-omnisend/)
 - [Brevo : prix, plans et limites en 2026 pour un e-commerce](/emailing/brevo-prix-plans-ecommerce/)
+- [Emailing e-commerce en France : consentement CNIL et règles Gmail, Yahoo, Outlook](/emailing/emailing-rgpd-consentement-gmail-yahoo-boutique-en-ligne/)

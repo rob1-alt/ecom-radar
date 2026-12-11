@@ -91,3 +91,4 @@ For a detailed Klaviyo budget estimate, see our article on [Klaviyo's cost at 25
 
 - [SMS marketing to France: how Brevo, Klaviyo and Omnisend bill it (2026)](/en/email-marketing/sms-marketing-cost-france-brevo-klaviyo-omnisend/)
 - [Brevo pricing, plans and limits in 2026 for e-commerce](/en/email-marketing/brevo-pricing-plans-ecommerce/)
+- [Email marketing for a French online store: CNIL consent and Gmail, Yahoo, Outlook rules](/en/email-marketing/email-marketing-consent-gmail-yahoo-rules-france-ecommerce/)

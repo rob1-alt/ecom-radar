@@ -101,3 +101,4 @@ If SMS matters to your strategy, see our comparison of [SMS marketing costs in F
 - [The 5 best email marketing tools for Shopify in 2026](/en/email-marketing/best-shopify-email-marketing-tools/)
 - [Brevo pricing, plans and limits in 2026 for e-commerce](/en/email-marketing/brevo-pricing-plans-ecommerce/)
 - [SMS marketing to France: how Brevo, Klaviyo and Omnisend bill it (2026)](/en/email-marketing/sms-marketing-cost-france-brevo-klaviyo-omnisend/)
+- [Email marketing for a French online store: CNIL consent and Gmail, Yahoo, Outlook rules](/en/email-marketing/email-marketing-consent-gmail-yahoo-rules-france-ecommerce/)
