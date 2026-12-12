@@ -101,6 +101,7 @@ Shopify charges additional transaction fees when you don't use Shopify Payments.
 
 ## Related reading
 
+- [Selling at fairs or pop-ups: SumUp, Zettle, Square or Stripe Terminal, what fees in France in 2026?](/en/payments/card-reader-markets-pop-ups-sumup-zettle-square-stripe/)
 - [Accepting Wero on your online store: fees and compatible providers (December 2026)](/en/payments/accept-wero-online-store-fees/)
 - [The 5 best ecommerce payment solutions in 2026](/en/payments/best-ecommerce-payment-solutions/)
 - [Card chargebacks: how much do they cost with Stripe, Shopify Payments, PayPal and Mollie?](/en/payments/chargeback-fees-stripe-shopify-paypal-mollie/)

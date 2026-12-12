@@ -93,6 +93,10 @@ L'[aide Shopify](https://help.shopify.com/en/manual/payments/third-party-provide
 
 Pour un comparatif complet des prestataires, lis [les meilleures solutions de paiement pour l'e-commerce](/paiement/meilleures-solutions-paiement-ecommerce/).
 
+## À lire aussi
+
+- [Vendre en salon ou en pop-up : SumUp, Zettle, Square ou Stripe Terminal, quels frais en 2026 ?](/paiement/terminal-paiement-salon-marche-sumup-zettle-square-stripe/)
+
 ## Sources
 
 - [Page des frais PayPal pour les marchands (France)](https://www.paypal.com/fr/business/paypal-business-fees), mise à jour le 4 novembre 2026, consultée le 19 novembre 2026.

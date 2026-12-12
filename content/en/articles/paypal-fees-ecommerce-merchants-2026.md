@@ -95,6 +95,10 @@ For transactions under €5, PayPal offers, on approval, a rate of 5.0% + €0.1
 
 For a full comparison of providers, read [the best ecommerce payment solutions](/en/payments/best-ecommerce-payment-solutions/).
 
+## Related reading
+
+- [Selling at fairs or pop-ups: SumUp, Zettle, Square or Stripe Terminal, what fees in France in 2026?](/en/payments/card-reader-markets-pop-ups-sumup-zettle-square-stripe/)
+
 ## Sources
 
 - [PayPal merchant fees page (France)](https://www.paypal.com/fr/business/paypal-business-fees), updated Nov 4, 2026, checked Nov 19, 2026.
