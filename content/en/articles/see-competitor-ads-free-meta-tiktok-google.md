@@ -99,3 +99,4 @@ For the full method (store, ads, emails, traffic), follow our guide to [analyze 
 ## Related reading
 
 - [Monitoring competitor prices: Prisync, Price2Spy, Pricefy or Google Merchant Center?](/en/competitor-intel/competitor-price-monitoring-prisync-price2spy-pricefy/)
+- [Monitoring what people say about your brand online: Google Alerts, Talkwalker, Awario, Brand24 or Mention?](/en/competitor-intel/brand-monitoring-online-store-google-alerts-brand24-mention-awario/)

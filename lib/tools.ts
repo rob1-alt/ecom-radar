@@ -1,5 +1,10 @@
 // Annuaire des outils cités. Le logo vient du favicon officiel de l'éditeur.
 export const TOOLS: Record<string, { domain: string; url: string }> = {
+  "Google Alerts": { domain: "google.com", url: "https://www.google.com/alerts" },
+  "Talkwalker Alerts": { domain: "talkwalker.com", url: "https://www.talkwalker.com/alerts" },
+  Awario: { domain: "awario.com", url: "https://awario.com" },
+  Brand24: { domain: "brand24.com", url: "https://brand24.com" },
+  Mention: { domain: "mention.com", url: "https://mention.com" },
   Refine: { domain: "getrefine.ai", url: "https://getrefine.ai" },
   "Peec AI": { domain: "peec.ai", url: "https://peec.ai" },
   Hikoo: { domain: "tryhikoo.com", url: "https://www.tryhikoo.com/fr/" },
