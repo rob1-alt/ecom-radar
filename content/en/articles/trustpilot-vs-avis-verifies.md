@@ -1,24 +1,24 @@
 ---
 title: "Trustpilot vs Avis Vérifiés"
-description: "Company reviews or certified purchase-linked reviews: Trustpilot and Avis Vérifiés compared on pricing, product reviews and Google, checked on Oct 18, 2026."
+description: "Company reviews or certified purchase-linked reviews: Trustpilot and Avis Vérifiés compared on pricing, product reviews and Google, rechecked on Dec 14, 2026."
 category: avis-clients
 type: Face-à-face
 date: 2026-10-07
-updated: 2026-10-18
+updated: 2026-12-14
 readTime: 6
 tools: ["Trustpilot", "Avis Vérifiés"]
 cited: [0, 0, 0, 0]
 sample: false
-answer: "**Avis Vérifiés** (Skeepers group) for brand and product reviews tied to proof of purchase, certified NF ISO 20488, with Google Shopping stars from the Starter plan (from €69/month for 400 orders). **Trustpilot** for company reviews, with a free plan at 50 invitations per month and paid plans from $99/month billed annually; product reviews are a paid add-on."
+answer: "**Avis Vérifiés** (Skeepers group) for brand and product reviews tied to proof of purchase, certified NF ISO 20488, with Google Shopping stars from the Starter plan (from €69/month excl. VAT for 400 review requests, first-year price). **Trustpilot** for company reviews, with a free plan at 50 invitations per month; the first paid plan shown is Plus, from $319/month billed annually (checked Dec 14, 2026), and product reviews are a paid add-on."
 faq:
   - q: "How much does Trustpilot cost?"
-    a: "On the pricing page checked on Oct 18, 2026: Free plan (50 invitations per month), Starter at $99/month, Plus at $319/month and Premium at $799/month, per domain and billed annually, plus Enterprise on quote."
+    a: "On the pricing page checked on Dec 14, 2026: Free plan (50 invitations per month), Plus from $319/month and Premium from $799/month, per domain and billed annually with a 12-month commitment, plus Enterprise on quote. The $99/month Starter plan, listed in October 2026, no longer appears on the page."
   - q: "How much does Avis Vérifiés cost?"
-    a: "On the pricing page checked on Oct 18, 2026: Mini from €35/month for 200 orders, Starter from €69/month for 400 orders, Advanced and Premium on quote."
+    a: "On the pricing page checked on Dec 14, 2026: Mini from €35/month excl. VAT for 200 review requests, Starter from €69/month excl. VAT for 400 review requests, Advanced and Premium on quote. These prices apply to the first year of subscription; renewal terms are set out in the quote."
   - q: "Which one shows stars in Google?"
     a: "Avis Vérifiés presents itself as a Google Review Partner and includes, from Starter, stars in Google results (rich snippets, Google Shopping) and the Google Seller Ratings partnership. Trustpilot describes itself as a Google-approved review platform."
   - q: "Do both work with Shopify?"
-    a: "Yes. Trustpilot has an official Shopify app with a free plan, and Avis Vérifiés says it connects to Shopify, PrestaShop and Magento."
+    a: "Yes. Trustpilot has an official Shopify app with a free plan, and Avis Vérifiés says it connects to Shopify, PrestaShop, Magento and WooCommerce."
 slug: trustpilot-vs-avis-verifies
 translationOf: trustpilot-vs-avis-verifies
 ---
@@ -32,15 +32,15 @@ translationOf: trustpilot-vs-avis-verifies
 | Link to a purchase | Invitations sent after an order | Reviews tied to proof of purchase |
 | Certification | Not mentioned on the pricing page | NF ISO 20488 (AFNOR) |
 | Google | Google-approved review platform | Google Review Partner, Seller Ratings, Google Shopping stars (from Starter) |
-| Shopify | Official app, free plan | Shopify, PrestaShop, Magento integration |
+| Shopify | Official app, free plan | Shopify, PrestaShop, Magento, WooCommerce integration |
 | Free plan | Yes, 50 invitations per month | Not shown |
-| Paid starting price | $99/month (annual, per domain) | From €35/month (200 orders) |
+| Paid starting price | Plus, from $319/month (annual, per domain) | Mini, from €35/month excl. VAT (200 review requests, 1st year) |
 
-Sources: [Trustpilot pricing page](https://business.trustpilot.com/pricing), [Avis Vérifiés website](https://fr.avis-verifies.com/) and [Avis Vérifiés pricing page](https://fr.avis-verifies.com/tarifs/), checked on Oct 18, 2026.
+Sources: [Trustpilot pricing page](https://business.trustpilot.com/pricing), [Avis Vérifiés website](https://fr.avis-verifies.com/) and [Avis Vérifiés pricing page](https://fr.avis-verifies.com/tarifs/), checked on Dec 14, 2026.
 
 ## Two approaches to customer reviews
 
-**Trustpilot** is first a platform for reviews about the company. You invite customers after an order (by email or automation, according to [Trustpilot's Shopify app](https://apps.shopify.com/trustpilot-reviews)), and reviews appear on your Trustpilot page and in TrustBox widgets on your store. Product reviews exist, but as a **paid add-on** from the Starter plan.
+**Trustpilot** is first a platform for reviews about the company. You invite customers after an order (by email or automation, according to [Trustpilot's Shopify app](https://apps.shopify.com/trustpilot-reviews)), and reviews appear on your Trustpilot page and in TrustBox widgets on your store. Product reviews exist, but as a **paid add-on** (Plus, Premium and Enterprise plans, according to the pricing page).
 
 **Avis Vérifiés**, published by Skeepers, collects brand, product and store reviews **tied to proof of purchase**. The website announces collection, management and moderation certified **NF ISO 20488 (AFNOR)**, more than 8,000 client brands in Europe and more than 26 million reviews, according to [its homepage](https://fr.avis-verifies.com/).
 
@@ -48,26 +48,27 @@ Sources: [Trustpilot pricing page](https://business.trustpilot.com/pricing), [Av
 
 | Plan | Price (annual, per domain) | Invitations per month | Users |
 | --- | --- | --- | --- |
-| Free | Free | 50 | Not specified |
-| Starter | $99/month | 100 | 1 |
-| Plus | $319/month | 300 | 3 |
-| Premium | $799/month | 1,000 | 10 |
+| Free | Free | 50 | 1 |
+| Plus | From $319/month | 300 | 3 |
+| Premium | From $799/month | 1,000 | 10 |
 | Enterprise | On quote | Unlimited | 1,000 |
 
-Pricing checked on [Trustpilot pricing page](https://business.trustpilot.com/pricing) on Oct 18, 2026. Prices are shown in dollars, billed annually with a 12-month commitment; each domain is priced separately. Starter is only for new small business customers (up to $5M revenue). Plus has a 14-day free trial. Product reviews are a paid add-on (Starter and above), API access an add-on for Premium and Enterprise only.
+Pricing checked on [Trustpilot pricing page](https://business.trustpilot.com/pricing) on Dec 14, 2026. Prices are shown in dollars and billed annually; all contracts carry a 12-month commitment and each domain is priced separately. The quote takes into account traffic, business size and annual revenue. Plus has a 14-day free trial. Product reviews are a paid add-on (Plus and above), API access an add-on for Premium and Enterprise only.
+
+**What changed since October 2026:** the Starter plan ($99/month, 100 invitations), recorded on this page on Oct 18, 2026, is no longer listed. The first paid tier shown is now Plus, from $319/month.
 
 ## Avis Vérifiés pricing
 
 | Plan | Price | Included volume | Key points |
 | --- | --- | --- | --- |
-| Mini | From €35/month | 200 orders | To collect your first reviews |
-| Starter | From €69/month | 400 orders | Google stars (rich snippets, Google Shopping), Google Seller Ratings partnership, distribution to Google and Tripadvisor, API integration |
-| Advanced | On quote | Not specified | Photos and videos, AI-assisted replies, AI review summaries, in-store reviews |
-| Premium | On quote | Not specified | Satisfaction surveys (NPS, CSAT, CES), unified customer feedback management |
+| Mini | From €35/month excl. VAT | 200 review requests | Brand and product reviews, NF ISO 20488 moderation, Shopify, PrestaShop, WooCommerce integrations; no Google stars |
+| Starter | From €69/month excl. VAT | 400 review requests | Google stars (rich snippets, Google Shopping), Google Seller Ratings partnership, review sharing (Google, Trustpilot), API integration |
+| Advanced | On quote | Not specified | Photo and video reviews, store reviews |
+| Premium | On quote | Not specified | Custom multichannel satisfaction surveys, unified customer feedback management |
 
-Pricing checked on [Avis Vérifiés pricing page](https://fr.avis-verifies.com/tarifs/) on Oct 18, 2026. The page does not state the commitment period or whether prices exclude VAT.
+Pricing checked on [Avis Vérifiés pricing page](https://fr.avis-verifies.com/tarifs/) on Dec 14, 2026. Prices are in euros excluding VAT, in force since Oct 6, 2026, and apply only to the first year of subscription; renewal terms are set out in the quote. Mini and Starter are designed for companies under €2M and €5M in revenue. Billing is per review request sent, reminders included. The commitment period is not stated.
 
-**What this means for a small store:** Trustpilot Starter comes to $1,188 per year for 100 invitations per month, with no product reviews included. Avis Vérifiés Starter starts at €69/month for 400 orders, with Google Shopping stars included. If you just want to get started, Trustpilot's Free plan (50 invitations per month) costs nothing.
+**What this means for a small store:** Trustpilot's first paid plan (Plus) comes to at least $3,828 per year ($319 × 12) for 300 invitations per month, with no product reviews included. Avis Vérifiés Starter starts at €828 excl. VAT for the first year (€69 × 12) for 400 review requests per month, with Google Shopping stars included. If you just want to get started, Trustpilot's Free plan (50 invitations per month) costs nothing.
 
 ## Google and star ratings
 
@@ -80,7 +81,7 @@ This is often the deciding factor for a store.
 
 - You sell mainly in **France or Europe** and want reviews certified **NF ISO 20488** and tied to proof of purchase.
 - You want **Google Shopping stars** on your products without paying for a separate option.
-- You also run **physical stores** (in-store collection on Advanced).
+- You also run **physical stores** (store reviews on Advanced).
 
 ## When to choose Trustpilot
 
