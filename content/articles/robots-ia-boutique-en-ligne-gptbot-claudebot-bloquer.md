@@ -112,3 +112,4 @@ Pour le fichier voisin, lis notre guide [llms.txt sur Shopify](/visibilite-ia/ll
 
 - [llms.txt sur Shopify : ta boutique en a déjà un, faut-il payer une app ?](/visibilite-ia/llms-txt-shopify-app-ou-natif/)
 - [Les meilleurs outils GEO pour l'e-commerce en 2026](/visibilite-ia/meilleurs-outils-geo-ecommerce/)
+- [Vendre dans ChatGPT, Gemini ou Copilot depuis la France : ce qui est ouvert](/visibilite-ia/vendre-dans-chatgpt-gemini-copilot-depuis-la-france/)

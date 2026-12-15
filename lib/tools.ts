@@ -1,5 +1,10 @@
 // Annuaire des outils cités. Le logo vient du favicon officiel de l'éditeur.
 export const TOOLS: Record<string, { domain: string; url: string }> = {
+  ChatGPT: { domain: "chatgpt.com", url: "https://chatgpt.com" },
+  Gemini: { domain: "gemini.google.com", url: "https://gemini.google.com" },
+  "Microsoft Copilot": { domain: "copilot.microsoft.com", url: "https://copilot.microsoft.com" },
+  Perplexity: { domain: "perplexity.ai", url: "https://www.perplexity.ai" },
+  "Meta AI": { domain: "meta.ai", url: "https://www.meta.ai" },
   "Google Alerts": { domain: "google.com", url: "https://www.google.com/alerts" },
   "Talkwalker Alerts": { domain: "talkwalker.com", url: "https://www.talkwalker.com/alerts" },
   Awario: { domain: "awario.com", url: "https://awario.com" },

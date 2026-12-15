@@ -113,3 +113,4 @@ For the neighboring file, read our guide to [llms.txt on Shopify](/en/ai-visibil
 
 - [llms.txt on Shopify: your store already has one, should you pay for an app?](/en/ai-visibility/llms-txt-shopify-app-or-native/)
 - [The best GEO tools for e-commerce in 2026](/en/ai-visibility/best-geo-tools-ecommerce/)
+- [Selling in ChatGPT, Gemini or Copilot from France: what's open](/en/ai-visibility/sell-in-chatgpt-gemini-copilot-from-france/)
