@@ -88,3 +88,4 @@ These "from" prices are entry prices with no weight stated, and the full weight-
 - [How to reduce your online store's return rate](/en/returns-support/reduce-ecommerce-return-rate/)
 - [Colissimo rates 2026 for an online store](/en/shipping/colissimo-rates-online-store-2026/)
 - [Colissimo to Europe: 2026 and 2027 rates](/en/shipping/colissimo-international-rates-europe-2026-2027/)
+- [French packaging EPR: Citeo or Léko, what does it cost?](/en/shipping/france-packaging-epr-online-store-citeo-vs-leko-cost/)

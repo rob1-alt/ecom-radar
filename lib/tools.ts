@@ -97,6 +97,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Cloudflare: { domain: "cloudflare.com", url: "https://www.cloudflare.com" },
   "Google Search Console": { domain: "google.com", url: "https://search.google.com/search-console" },
   "Google Merchant Center": { domain: "google.com", url: "https://www.google.com/retail/solutions/merchant-center/" },
+  Citeo: { domain: "citeo.com", url: "https://www.citeo.com" },
+  "Léko": { domain: "leko-organisme.fr", url: "https://www.leko-organisme.fr" },
   Netrivals: { domain: "lengow.com", url: "https://www.lengow.com/fr/solutions/netrivals/veille-tarifaire-concurrentielle/" },
 };
 
