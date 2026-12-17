@@ -102,3 +102,4 @@ The 2027 online grid is already published (+5.2% to +5.6% for home delivery depe
 - [Colissimo rates 2026 for an online store](/en/shipping/colissimo-rates-online-store-2026/)
 - [Colissimo to Europe: 2026 and 2027 rates](/en/shipping/colissimo-international-rates-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/en/shipping/sendcloud-vs-boxtal/)
+- [Customer returns in France: what a Colissimo or Mondial Relay label costs, and who pays](/en/returns-support/customer-return-shipping-cost-france-colissimo-mondial-relay/)

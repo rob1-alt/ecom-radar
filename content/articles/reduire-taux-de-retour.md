@@ -91,3 +91,4 @@ La NRF estime que 9 % des retours sont frauduleux aux États-Unis : quantités g
 - [Bouton de rétractation obligatoire : 7 apps Shopify comparées](/retours-sav/bouton-retractation-shopify-apps-prix/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)
 - [Gorgias vs Zendesk pour un e-commerce](/retours-sav/gorgias-vs-zendesk/)
+- [Retour client : combien coûte une étiquette Colissimo ou Mondial Relay, et qui la paie ?](/retours-sav/cout-retour-client-colissimo-mondial-relay-qui-paie/)

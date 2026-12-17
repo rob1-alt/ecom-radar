@@ -102,3 +102,4 @@ La grille en ligne 2027 est déjà publiée (+5,2 % à +5,6 % à domicile selon 
 - [Tarifs Colissimo 2026 pour une boutique en ligne](/logistique/tarifs-colissimo-boutique-en-ligne-2026/)
 - [Colissimo vers l'Europe : tarifs 2026 et 2027](/logistique/colissimo-international-tarifs-europe-2026-2027/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)
+- [Retour client : combien coûte une étiquette Colissimo ou Mondial Relay, et qui la paie ?](/retours-sav/cout-retour-client-colissimo-mondial-relay-qui-paie/)
