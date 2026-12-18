@@ -100,3 +100,4 @@ Pour comparer les outils sur l'email, vois aussi [Klaviyo vs Brevo](/emailing/kl
 - [Brevo : prix, plans et limites en 2026 pour un e-commerce](/emailing/brevo-prix-plans-ecommerce/)
 - [Klaviyo vs Brevo : lequel choisir pour un e-commerce ?](/emailing/klaviyo-vs-brevo/)
 - [Omnisend : prix, avis, alternatives](/emailing/omnisend-avis-prix/)
+- [WhatsApp marketing en France : combien ça coûte face au SMS ?](/emailing/whatsapp-marketing-france-prix-vs-sms/)

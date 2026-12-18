@@ -34,6 +34,7 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Omnisend: { domain: "omnisend.com", url: "https://www.omnisend.com" },
   "Shopify Messaging": { domain: "shopify.com", url: "https://apps.shopify.com/shopify-messaging" },
   Splio: { domain: "splio.com", url: "https://splio.com" },
+  Twilio: { domain: "twilio.com", url: "https://www.twilio.com/fr-fr/whatsapp/pricing" },
   Mailchimp: { domain: "mailchimp.com", url: "https://mailchimp.com" },
   Gorgias: { domain: "gorgias.com", url: "https://www.gorgias.com" },
   Loop: { domain: "loopreturns.com", url: "https://www.loopreturns.com" },
