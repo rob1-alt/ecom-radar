@@ -118,6 +118,7 @@ Avant de migrer, vérifie aussi tes obligations d'affichage : la loi française 
 
 ## À lire aussi
 
+- [Changer d'app d'avis sur Shopify sans perdre ses avis](/avis-clients/changer-app-avis-shopify-migrer-avis-yotpo-loox-judge-me/)
 - [Trustpilot vs Avis Vérifiés](/avis-clients/trustpilot-vs-avis-verifies/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)
 - [Judge.me vs Loox](/avis-clients/judge-me-vs-loox/)

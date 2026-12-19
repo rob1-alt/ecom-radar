@@ -33,6 +33,8 @@ D'après sa [fiche Shopify App Store](https://apps.shopify.com/yotpo-social-revi
 
 Tarifs relevés sur la [fiche Shopify App Store de Yotpo](https://apps.shopify.com/yotpo-social-reviews) le 18 octobre 2026. Prix en dollars ; des frais externes peuvent être facturés par Yotpo en dehors de ta facture Shopify, selon la fiche.
 
+**Mise à jour du 19 décembre 2026 :** la fiche Shopify de Yotpo Product Reviews indiquait le 16 décembre que l'app n'est pas disponible actuellement sur l'App Store, donc pas d'installation possible par cette voie. Le point sur la situation et la marche à suivre : [changer d'app d'avis sans perdre ses avis](/avis-clients/changer-app-avis-shopify-migrer-avis-yotpo-loox-judge-me/).
+
 La raison principale de chercher une alternative : le prix des plans payants change avec ton volume de commandes, et les fonctions Google Seller Rating et résumé IA sont réservées au plan Pro.
 
 ## Les alternatives

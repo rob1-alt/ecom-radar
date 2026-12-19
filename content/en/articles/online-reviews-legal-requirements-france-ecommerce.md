@@ -20,7 +20,7 @@ faq:
   - q: "What are the penalties for fake reviews?"
     a: "Publishing or having others publish fake reviews is a misleading commercial practice (L121-4, 28°). According to an analysis by law firm CMS dated May 28, 2024, the base penalty is 2 years in prison and a €300,000 fine for an individual (€1.5 million for a company), raised to 5 years and €750,000 (€3.75 million for a company) when the practice is committed online, since the law of May 10, 2024."
   - q: "Is Judge.me's verified buyer badge enough?"
-    a: "It is part of the answer. Judge.me automatically gives the Verified badge to reviews collected through its request emails, a Shopify customer account or certain integrations, and not to imported reviews. Its transparency badges (included in the free plan) show where each review came from. The documentation we read does not mention French law: the French notices (experience date, control section, retention period) still need to be checked on your store."
+    a: "It is part of the answer. Judge.me automatically gives the Verified badge to reviews collected through its request emails, a Shopify customer account or certain integrations, and not to reviews imported from a spreadsheet, Amazon or AliExpress (those from Loox, Yotpo or Stamped can get it if linked to a purchase in Shopify). Its transparency badges (included in the free plan) show where each review came from. The documentation we read does not mention French law: the French notices (experience date, control section, retention period) still need to be checked on your store."
 ---
 
 ## The essentials in one table
@@ -71,7 +71,7 @@ Fake reviews fall under misleading commercial practices (article L132-2). Accord
 
 | Tool | Price found | Purchase verification | Displayed transparency |
 | --- | --- | --- | --- |
-| **Judge.me** | Free $0; Awesome $15/month (USD, monthly only) | Automatic Verified badge depending on collection channel; imported reviews not verified | Transparency badges (source, rewarded review) in the free plan |
+| **Judge.me** | Free $0; Awesome $15/month (USD, monthly only) | Automatic Verified badge depending on collection channel; imported reviews not verified, except some from Loox, Yotpo or Stamped | Transparency badges (source, rewarded review) in the free plan |
 | **Avis Vérifiés** | From €35/month (Mini, 200 orders) as of Oct 18, 2026 | Post-purchase invitation, otherwise proof of purchase under 12 months old | Public charter: timelines, rejection reasons, incentives, dates |
 | **Trustpilot** | Free (50 invitations/month); Plus from $319/month, Premium from $799/month, per domain, 12-month commitment | Not detailed on the pricing page | Not detailed on the pricing page |
 

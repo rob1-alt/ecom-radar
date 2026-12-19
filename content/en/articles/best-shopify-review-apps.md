@@ -79,6 +79,8 @@ The Awesome plan at $15/month (15-day trial) adds AI features (replies, summarie
 
 **Yotpo** offers a free plan up to 50 orders/month according to its [Shopify listing](https://apps.shopify.com/yotpo-social-reviews). Starter at $15/month adds photo and video collection, Google rich snippets and Google Shopping Ads. Pro at $119/month adds Google seller ratings, custom questions and an AI review summary. Paid plan prices vary with order volume, and Yotpo may bill some charges outside the Shopify invoice. The app is listed in English.
 
+**Update, Dec 19, 2026:** on Dec 16 the Yotpo Product Reviews listing said the app is not currently available on the Shopify App Store, so it can't be installed that way. Where things stand and what to do: [switching review apps without losing reviews](/en/reviews/switch-shopify-review-app-migrate-reviews-yotpo-loox-judge-me/).
+
 ## How we compared
 
 Prices, caps and features come from the vendors' pricing pages and Shopify App Store listings, checked on Oct 18, 2026. We did not install these apps on a store: check the rendering and the impact on your page speed during the trial period. To go further, see our [Judge.me vs Loox](/en/reviews/judge-me-vs-loox/) head-to-head and our [Yotpo alternatives](/en/reviews/yotpo-alternatives/).

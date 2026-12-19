@@ -29,6 +29,7 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   "Société des Avis Garantis": { domain: "societe-des-avis-garantis.fr", url: "https://www.societe-des-avis-garantis.fr" },
   "Trusted Shops": { domain: "trustedshops.com", url: "https://business.trustedshops.com" },
   Yotpo: { domain: "yotpo.com", url: "https://www.yotpo.com" },
+  Stamped: { domain: "stamped.io", url: "https://stamped.io" },
   Klaviyo: { domain: "klaviyo.com", url: "https://www.klaviyo.com" },
   Brevo: { domain: "brevo.com", url: "https://www.brevo.com" },
   Omnisend: { domain: "omnisend.com", url: "https://www.omnisend.com" },

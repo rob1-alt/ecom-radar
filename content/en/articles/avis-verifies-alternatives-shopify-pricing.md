@@ -120,6 +120,7 @@ Before switching, also check your display obligations: French law requires you t
 
 ## Related reading
 
+- [Switching Shopify review apps without losing reviews](/en/reviews/switch-shopify-review-app-migrate-reviews-yotpo-loox-judge-me/)
 - [Trustpilot vs Avis Vérifiés](/en/reviews/trustpilot-vs-avis-verifies/)
 - [Google Shopping star ratings: how to get them and what it costs](/en/reviews/google-shopping-star-ratings/)
 - [Judge.me vs Loox](/en/reviews/judge-me-vs-loox/)

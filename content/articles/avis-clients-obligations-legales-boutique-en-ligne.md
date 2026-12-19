@@ -20,7 +20,7 @@ faq:
   - q: "Combien risque-t-on pour des faux avis ?"
     a: "Diffuser ou faire diffuser de faux avis est une pratique commerciale trompeuse (L121-4, 28°). Selon une analyse du cabinet CMS du 28 mai 2024, la peine de base est de 2 ans de prison et 300 000 € d'amende pour une personne physique (1,5 million d'euros pour une société), portée à 5 ans et 750 000 € (3,75 millions d'euros pour une société) quand la pratique est commise en ligne, depuis la loi du 10 mai 2024."
   - q: "Le badge « acheteur vérifié » de Judge.me suffit-il ?"
-    a: "C'est une partie de la réponse. Judge.me attribue automatiquement le badge Verified aux avis collectés par ses e-mails de demande, par un compte client Shopify ou par certaines intégrations, et ne le donne pas aux avis importés. Ses badges de transparence (inclus dans le plan gratuit) affichent l'origine de chaque avis. La documentation consultée ne parle pas du droit français : les mentions françaises (date de l'expérience, rubrique sur le contrôle, délai de conservation) restent à vérifier sur ta boutique."
+    a: "C'est une partie de la réponse. Judge.me attribue automatiquement le badge Verified aux avis collectés par ses e-mails de demande, par un compte client Shopify ou par certaines intégrations, et ne le donne pas aux avis importés d'un tableur, d'Amazon ou d'AliExpress (ceux venant de Loox, Yotpo ou Stamped peuvent l'être s'ils sont reliés à un achat dans Shopify). Ses badges de transparence (inclus dans le plan gratuit) affichent l'origine de chaque avis. La documentation consultée ne parle pas du droit français : les mentions françaises (date de l'expérience, rubrique sur le contrôle, délai de conservation) restent à vérifier sur ta boutique."
 ---
 
 ## L'essentiel en un tableau
@@ -71,7 +71,7 @@ Les faux avis relèvent des pratiques commerciales trompeuses (article L132-2). 
 
 | Outil | Prix relevé | Vérification d'achat | Transparence affichée |
 | --- | --- | --- | --- |
-| **Judge.me** | Free 0 $ ; Awesome 15 $/mois (USD, mensuel uniquement) | Badge Verified automatique selon le canal de collecte ; avis importés non vérifiés | Badges de transparence (origine, avis récompensé) dans le plan gratuit |
+| **Judge.me** | Free 0 $ ; Awesome 15 $/mois (USD, mensuel uniquement) | Badge Verified automatique selon le canal de collecte ; avis importés non vérifiés, sauf certains avis de Loox, Yotpo ou Stamped | Badges de transparence (origine, avis récompensé) dans le plan gratuit |
 | **Avis Vérifiés** | À partir de 35 €/mois (Mini, 200 commandes) au 18 octobre 2026 | Invitation après achat, preuve d'achat de moins de 12 mois sinon | Charte publique : délais, motifs de refus, contreparties, dates |
 | **Trustpilot** | Free (50 invitations/mois) ; Plus dès 319 $/mois, Premium dès 799 $/mois, par domaine, engagement 12 mois | Non détaillé sur la page tarifs | Non détaillé sur la page tarifs |
 

@@ -63,4 +63,5 @@ Voir notre sélection des [meilleurs outils d'avis clients pour Shopify](/avis-c
 
 ## À lire aussi
 
+- [Changer d'app d'avis sur Shopify sans perdre ses avis](/avis-clients/changer-app-avis-shopify-migrer-avis-yotpo-loox-judge-me/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)

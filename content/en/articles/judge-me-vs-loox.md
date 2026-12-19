@@ -65,4 +65,5 @@ See our pick of the [best Shopify review apps](/en/reviews/best-shopify-review-a
 
 ## Related reading
 
+- [Switching Shopify review apps without losing reviews](/en/reviews/switch-shopify-review-app-migrate-reviews-yotpo-loox-judge-me/)
 - [Google Shopping star ratings: how to get them and what it costs](/en/reviews/google-shopping-star-ratings/)

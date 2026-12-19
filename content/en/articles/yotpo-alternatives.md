@@ -35,6 +35,8 @@ According to its [Shopify App Store listing](https://apps.shopify.com/yotpo-soci
 
 Pricing checked on the [Yotpo Shopify App Store listing](https://apps.shopify.com/yotpo-social-reviews) on Oct 18, 2026. Prices in USD; external charges may be billed by Yotpo outside your Shopify invoice, according to the listing.
 
+**Update, Dec 19, 2026:** on Dec 16 the Yotpo Product Reviews listing said the app is not currently available on the Shopify App Store, so it can't be installed that way. Where things stand and what to do: [switching review apps without losing reviews](/en/reviews/switch-shopify-review-app-migrate-reviews-yotpo-loox-judge-me/).
+
 The main reason to look elsewhere: paid plan pricing changes with your order volume, and Google Seller Rating and the AI summary are limited to the Pro plan.
 
 ## The alternatives
