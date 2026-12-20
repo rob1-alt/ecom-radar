@@ -95,6 +95,7 @@ Pour un comparatif complet des prestataires, lis [les meilleures solutions de pa
 
 ## À lire aussi
 
+- [Rembourser un client : combien de frais tu perds chez Stripe, PayPal, Mollie, PayPlug, Shopify Payments et Alma ?](/paiement/frais-remboursement-client-stripe-paypal-mollie-shopify/)
 - [Vendre en salon ou en pop-up : SumUp, Zettle, Square ou Stripe Terminal, quels frais en 2026 ?](/paiement/terminal-paiement-salon-marche-sumup-zettle-square-stripe/)
 
 ## Sources

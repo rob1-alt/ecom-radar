@@ -9,10 +9,10 @@ readTime: 5
 tools: ["Alma", "Klarna"]
 cited: [0, 0, 0, 0]
 sample: false
-answer: "**Alma**, éditeur basé en France, propose le paiement en 2, 3 ou 4 fois et le paiement plus tard à J+15 ou J+30, avec l'intégralité des fonds versée immédiatement au marchand. **Klarna** s'ajoute sur Shopify via Shopify Payments, mais la France ne figure pas parmi les pays de boutique listés dans sa documentation au 8 novembre 2026. Alma publie ses frais marchands (3,60 % HT en 2, 3 ou 4 fois, 4,20 % HT en paiement différé, relevé le 8 novembre 2026) ; Klarna n'affiche pas les siens dans sa documentation Shopify."
+answer: "**Alma**, éditeur basé en France, propose le paiement en 2, 3 ou 4 fois et le paiement plus tard à J+15 ou J+30, avec l'intégralité des fonds versée immédiatement au marchand. **Klarna** s'ajoute sur Shopify via Shopify Payments, mais la France ne figure pas parmi les pays de boutique listés dans sa documentation au 8 novembre 2026. Alma publie ses frais marchands (3,60 % HT en 2 fois, 3,80 % en 3 fois, 4,80 % en 4 fois, 4,20 % à J+15 et 4,60 % à J+30, relevé le 19 décembre 2026) ; Klarna n'affiche pas les siens dans sa documentation Shopify."
 faq:
   - q: "Combien coûtent Alma et Klarna pour un marchand ?"
-    a: "Sur la page tarifs d'Alma au 8 novembre 2026 : 3,60 % HT pour le paiement en 2, 3 ou 4 fois et 4,20 % HT pour le paiement différé (J+15, J+30), sans abonnement ni frais d'installation, soit 2,16 € et 2,52 € sur une commande de 60 €. Klarna n'affiche pas ses frais dans la documentation Shopify consultée : demande une offre."
+    a: "Sur la page tarifs d'Alma au 19 décembre 2026 : 3,60 % HT en 2 fois, 3,80 % en 3 fois, 4,80 % en 4 fois, 4,20 % à J+15 et 4,60 % à J+30, sans abonnement ni frais d'installation, soit 2,16 €, 2,28 €, 2,88 €, 2,52 € et 2,76 € HT sur une commande de 60 €. Klarna n'affiche pas ses frais dans la documentation Shopify consultée : demande une offre."
   - q: "Quelles options de paiement propose Alma ?"
     a: "D'après sa fiche Shopify App Store, Alma propose le paiement en 2, 3 ou 4 fois et le paiement plus tard à J+15 ou J+30. Le marchand reçoit immédiatement l'intégralité des fonds."
   - q: "Klarna est-il disponible sur une boutique Shopify française ?"
@@ -29,9 +29,9 @@ faq:
 | Versement au marchand | Intégralité des fonds immédiatement | Dans le prochain versement Shopify Payments |
 | Intégration Shopify | App gratuite Alma ‑ Badge (widget) et extension de checkout | Via Shopify Payments ; module Klarna Payments réservé aux marchands sous contrat direct |
 | Boutique basée en France | Éditeur basé en France (Neuilly-sur-Seine) | France absente de la liste des pays de boutique Shopify Payments |
-| Frais marchands publics | 3,60 % HT (2, 3 ou 4 fois) ; 4,20 % HT (J+15, J+30) | Non affichés dans la documentation Shopify |
+| Frais marchands publics | HT : 3,60 % (2 fois), 3,80 % (3 fois), 4,80 % (4 fois), 4,20 % (J+15), 4,60 % (J+30) | Non affichés dans la documentation Shopify |
 
-Informations relevées le 8 novembre 2026 sur la [fiche Shopify App Store d'Alma](https://apps.shopify.com/alma-badge?locale=fr), la [page tarifs d'Alma](https://almapay.com/pricing), la [documentation Klarna pour Shopify Payments](https://docs.klarna.com/platform-solutions/e-commerce-platforms/shopify/payments/shopify-payments) et la [documentation du module Klarna Payments](https://docs.klarna.com/platform/shopify/payments/klarna-payments-module/).
+Informations relevées le 8 novembre 2026 (frais d'Alma : 19 décembre 2026) sur la [fiche Shopify App Store d'Alma](https://apps.shopify.com/alma-badge?locale=fr), la [page tarifs d'Alma](https://almapay.com/pricing), la [documentation Klarna pour Shopify Payments](https://docs.klarna.com/platform-solutions/e-commerce-platforms/shopify/payments/shopify-payments) et la [documentation du module Klarna Payments](https://docs.klarna.com/platform/shopify/payments/klarna-payments-module/).
 
 ## Alma
 
@@ -39,7 +39,7 @@ D'après sa [fiche Shopify](https://apps.shopify.com/alma-badge?locale=fr), **Al
 
 À savoir : dans une réponse à un avis sur la fiche, Alma explique que ses partenaires bancaires limitent les types d'activité acceptés et que ses procédures de risque de crédit sont strictes. Toutes les boutiques ne sont donc pas éligibles.
 
-La [page tarifs d'Alma](https://almapay.com/pricing) publie les frais marchands, hors TVA : 3,60 % pour le paiement en 2, 3 ou 4 fois et 4,20 % pour le paiement différé (J+15, J+30), dont 0,71 % de frais de base ; le reste peut être partagé avec le client, dans le respect de la réglementation. Il n'y a ni abonnement ni frais d'installation, l'offre standard couvre jusqu'à 1 M€ de chiffre d'affaires, et les taux peuvent être ajustés selon le risque (hausse automatique pour American Express et les cartes professionnelles). Sur une commande de 60 €, cela fait 2,16 € HT (3,60 %) ou 2,52 € HT (4,20 %) si tu ne partages rien avec le client. La fiche de l'app Badge affiche par ailleurs 19 avis pour une note moyenne de 2,2 sur 5.
+La [page tarifs d'Alma](https://almapay.com/pricing) publie les frais marchands, hors TVA : 3,60 % en 2 fois, 3,80 % en 3 fois, 4,80 % en 4 fois, 4,20 % à J+15 et 4,60 % à J+30 (relevé le 19 décembre 2026). Une partie de ces frais peut être partagée avec le client, dans le respect de la réglementation. Il n'y a ni abonnement ni frais d'installation, l'offre standard couvre jusqu'à 1 M€ de chiffre d'affaires, et les taux peuvent être ajustés selon le risque (hausse automatique pour American Express et les cartes professionnelles). Sur une commande de 60 €, cela fait 2,16 € HT en 2 fois, 2,28 € en 3 fois et 2,88 € en 4 fois si tu ne partages rien avec le client. La fiche de l'app Badge affiche par ailleurs 19 avis pour une note moyenne de 2,2 sur 5.
 
 ## Klarna
 
@@ -61,4 +61,5 @@ Voir aussi notre sélection des [meilleures solutions de paiement e-commerce](/p
 
 ## À lire aussi
 
+- [Rembourser un client : combien de frais tu perds chez Stripe, PayPal, Mollie, PayPlug, Shopify Payments et Alma ?](/paiement/frais-remboursement-client-stripe-paypal-mollie-shopify/)
 - [Litige carte (chargeback) : combien ça coûte avec Stripe, Shopify Payments, PayPal et Mollie ?](/paiement/cout-litige-carte-stripe-shopify-paypal-mollie/)

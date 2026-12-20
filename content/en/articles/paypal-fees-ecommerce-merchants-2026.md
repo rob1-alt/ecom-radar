@@ -97,6 +97,7 @@ For a full comparison of providers, read [the best ecommerce payment solutions](
 
 ## Related reading
 
+- [Refunding a customer: what fees do you lose with Stripe, PayPal, Mollie, PayPlug, Shopify Payments and Alma?](/en/payments/refund-fees-stripe-paypal-mollie-shopify/)
 - [Selling at fairs or pop-ups: SumUp, Zettle, Square or Stripe Terminal, what fees in France in 2026?](/en/payments/card-reader-markets-pop-ups-sumup-zettle-square-stripe/)
 
 ## Sources
