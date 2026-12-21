@@ -61,4 +61,5 @@ To compare the tools in detail, see our roundup of the [best Shopify spy tools](
 
 ## Related reading
 
+- [Seeing your competitors' Google keywords: Haloscan, Ranxplorer, Semrush, SE Ranking or Ahrefs?](/en/competitor-intel/competitor-google-keywords-haloscan-ranxplorer-semrush-ahrefs/)
 - [Monitoring competitor prices: Prisync, Price2Spy, Pricefy or Google Merchant Center?](/en/competitor-intel/competitor-price-monitoring-prisync-price2spy-pricefy/)

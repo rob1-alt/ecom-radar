@@ -102,6 +102,10 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Citeo: { domain: "citeo.com", url: "https://www.citeo.com" },
   "Léko": { domain: "leko-organisme.fr", url: "https://www.leko-organisme.fr" },
   Netrivals: { domain: "lengow.com", url: "https://www.lengow.com/fr/solutions/netrivals/veille-tarifaire-concurrentielle/" },
+  Haloscan: { domain: "haloscan.com", url: "https://www.haloscan.com" },
+  Ranxplorer: { domain: "ranxplorer.com", url: "https://ranxplorer.com" },
+  "SE Ranking": { domain: "seranking.com", url: "https://seranking.com" },
+  Ahrefs: { domain: "ahrefs.com", url: "https://ahrefs.com" },
 };
 
 export function logoUrl(name: string) {

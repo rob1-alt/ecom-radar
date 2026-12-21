@@ -67,5 +67,6 @@ Whatever the tool, traffic and sales figures are estimates. Use them to compare 
 
 ## Related reading
 
+- [Seeing your competitors' Google keywords: Haloscan, Ranxplorer, Semrush, SE Ranking or Ahrefs?](/en/competitor-intel/competitor-google-keywords-haloscan-ranxplorer-semrush-ahrefs/)
 - [How to analyze a competitor's Shopify store in 30 minutes](/en/competitor-intel/analyze-competitor-shopify-store/)
 - [See your competitors' ads for free: Meta, TikTok and Google in Europe](/en/competitor-intel/see-competitor-ads-free-meta-tiktok-google/)
