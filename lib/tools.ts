@@ -98,6 +98,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Shopify: { domain: "shopify.com", url: "https://www.shopify.com" },
   Cloudflare: { domain: "cloudflare.com", url: "https://www.cloudflare.com" },
   "Google Search Console": { domain: "google.com", url: "https://search.google.com/search-console" },
+  "Google Analytics": { domain: "analytics.google.com", url: "https://marketingplatform.google.com/about/analytics/" },
+  "Bing Webmaster Tools": { domain: "bing.com", url: "https://www.bing.com/webmasters" },
   "Google Merchant Center": { domain: "google.com", url: "https://www.google.com/retail/solutions/merchant-center/" },
   Citeo: { domain: "citeo.com", url: "https://www.citeo.com" },
   "Léko": { domain: "leko-organisme.fr", url: "https://www.leko-organisme.fr" },
