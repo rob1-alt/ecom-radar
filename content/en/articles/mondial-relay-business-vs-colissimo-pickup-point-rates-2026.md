@@ -97,6 +97,7 @@ Mondial Relay does not publish a business home-delivery grid on the Start offer 
 
 ## Related reading
 
+- [Lost or damaged parcel in France: who refunds your customer, and what Colissimo, Mondial Relay or Chronopost pay you back](/en/shipping/lost-damaged-parcel-compensation-france-colissimo-mondial-relay-chronopost/)
 - [Colissimo online or a business contract: which is cheaper in 2026?](/en/shipping/colissimo-business-contract-vs-online-rates-2026/)
 - [Colissimo rates 2026 for an online store](/en/shipping/colissimo-rates-online-store-2026/)
 - [Sendcloud vs Boxtal](/en/shipping/sendcloud-vs-boxtal/)

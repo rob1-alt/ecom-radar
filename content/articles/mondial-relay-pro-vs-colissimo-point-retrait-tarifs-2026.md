@@ -97,6 +97,7 @@ Mondial Relay ne publie pas de grille pro pour la livraison à domicile sur la p
 
 ## À lire aussi
 
+- [Colis perdu ou abîmé : qui rembourse ton client, et combien te rendent Colissimo, Mondial Relay ou Chronopost ?](/logistique/colis-perdu-abime-indemnisation-colissimo-mondial-relay-chronopost/)
 - [Colissimo en ligne ou contrat entreprise : lequel coûte le moins cher en 2026 ?](/logistique/colissimo-contrat-entreprise-vs-en-ligne-tarifs-2026/)
 - [Tarifs Colissimo 2026 pour une boutique en ligne](/logistique/tarifs-colissimo-boutique-en-ligne-2026/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)

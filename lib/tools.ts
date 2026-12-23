@@ -62,6 +62,7 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Boxtal: { domain: "boxtal.com", url: "https://www.boxtal.com" },
   Colissimo: { domain: "laposte.fr", url: "https://www.colissimo.entreprise.laposte.fr" },
   "Mondial Relay": { domain: "mondialrelay.fr", url: "https://www.mondialrelay.fr/solutions-professionnels/nos-offres-ecommercants" },
+  Chronopost: { domain: "chronopost.fr", url: "https://www.chronopost.fr" },
   Shippingbo: { domain: "shippingbo.com", url: "https://www.shippingbo.com" },
   Cubyn: { domain: "cubyn.com", url: "https://www.cubyn.com" },
   Stripe: { domain: "stripe.com", url: "https://stripe.com" },
