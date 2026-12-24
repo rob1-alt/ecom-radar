@@ -50,6 +50,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Tidio: { domain: "tidio.com", url: "https://www.tidio.com" },
   Intercom: { domain: "intercom.com", url: "https://www.intercom.com" },
   "Shopify Inbox": { domain: "shopify.com", url: "https://apps.shopify.com/inbox" },
+  Crisp: { domain: "crisp.chat", url: "https://crisp.chat" },
+  "tawk.to": { domain: "tawk.to", url: "https://www.tawk.to" },
   TrendTrack: { domain: "trendtrack.io", url: "https://www.trendtrack.io" },
   Minea: { domain: "minea.com", url: "https://www.minea.com" },
   "Koala Inspector": { domain: "koala-apps.io", url: "https://koala-apps.io" },

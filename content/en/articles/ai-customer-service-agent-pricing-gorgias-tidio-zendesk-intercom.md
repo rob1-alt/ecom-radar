@@ -90,3 +90,4 @@ Before paying for resolutions, cut requests at the source: an order tracking pag
 
 - [Gorgias alternatives: Freshdesk, Help Scout, Tidio, Zendesk](/en/returns-support/gorgias-alternatives/)
 - [Gorgias vs Zendesk](/en/returns-support/gorgias-vs-zendesk/)
+- [Free live chat: Shopify Inbox, Crisp, Tidio or tawk.to?](/en/returns-support/free-live-chat-online-store-shopify-inbox-crisp-tidio-tawk-to/)
