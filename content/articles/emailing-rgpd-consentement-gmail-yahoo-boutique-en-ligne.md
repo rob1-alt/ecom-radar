@@ -125,3 +125,4 @@ Les règles juridiques viennent des pages de la CNIL, consultées le 11 décembr
 
 - [Shopify Email (Shopify Messaging) : combien ça coûte vraiment face à Brevo, Klaviyo et Omnisend ?](/emailing/shopify-email-prix-limites-vs-klaviyo-brevo/)
 - [Klaviyo vs Brevo : lequel choisir pour un e-commerce ?](/emailing/klaviyo-vs-brevo/)
+- [Pop-up newsletter sur Shopify : gratuit avec Shopify Forms ou payant avec Privy, Poptin, OptiMonk, Wisepops ?](/emailing/popup-newsletter-shopify-prix-shopify-forms-privy-poptin-optimonk-wisepops/)

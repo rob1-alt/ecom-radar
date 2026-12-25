@@ -103,3 +103,4 @@ If SMS matters to your strategy, see our comparison of [SMS marketing costs in F
 - [SMS marketing to France: how Brevo, Klaviyo and Omnisend bill it (2026)](/en/email-marketing/sms-marketing-cost-france-brevo-klaviyo-omnisend/)
 - [Email marketing for a French online store: CNIL consent and Gmail, Yahoo, Outlook rules](/en/email-marketing/email-marketing-consent-gmail-yahoo-rules-france-ecommerce/)
 - [WhatsApp marketing in France: what does it cost vs SMS?](/en/email-marketing/whatsapp-marketing-cost-france-vs-sms/)
+- [Newsletter pop-up on Shopify: free with Shopify Forms or paid with Privy, Poptin, OptiMonk, Wisepops?](/en/email-marketing/shopify-newsletter-popup-pricing-shopify-forms-privy-poptin-optimonk-wisepops/)
