@@ -122,3 +122,4 @@ Avant de migrer, vérifie aussi tes obligations d'affichage : la loi française 
 - [Trustpilot vs Avis Vérifiés](/avis-clients/trustpilot-vs-avis-verifies/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)
 - [Judge.me vs Loox](/avis-clients/judge-me-vs-loox/)
+- [Avis clients sur WooCommerce : natif, CusRev, Avis Garantis ou Trustpilot ?](/avis-clients/avis-clients-woocommerce-plugin-gratuit-cusrev-avis-garantis-trustpilot/)

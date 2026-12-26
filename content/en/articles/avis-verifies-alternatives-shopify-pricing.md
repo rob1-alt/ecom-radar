@@ -124,3 +124,4 @@ Before switching, also check your display obligations: French law requires you t
 - [Trustpilot vs Avis Vérifiés](/en/reviews/trustpilot-vs-avis-verifies/)
 - [Google Shopping star ratings: how to get them and what it costs](/en/reviews/google-shopping-star-ratings/)
 - [Judge.me vs Loox](/en/reviews/judge-me-vs-loox/)
+- [Customer reviews on WooCommerce: native, CusRev, Avis Garantis or Trustpilot?](/en/reviews/woocommerce-product-reviews-plugin-free-cusrev-guaranteed-reviews-trustpilot/)

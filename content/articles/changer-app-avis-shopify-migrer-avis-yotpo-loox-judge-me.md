@@ -118,3 +118,4 @@ Pour choisir la suite, vois les [alternatives à Avis Vérifiés](/avis-clients/
 - [3 alternatives à Yotpo : prix et plans comparés](/avis-clients/alternatives-yotpo/)
 - [Judge.me vs Loox](/avis-clients/judge-me-vs-loox/)
 - [Alternatives à Avis Vérifiés sur Shopify](/avis-clients/alternatives-avis-verifies-shopify-prix/)
+- [Avis clients sur WooCommerce : natif, CusRev, Avis Garantis ou Trustpilot ?](/avis-clients/avis-clients-woocommerce-plugin-gratuit-cusrev-avis-garantis-trustpilot/)

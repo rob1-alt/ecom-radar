@@ -120,3 +120,4 @@ To choose what comes next, see the [Avis Vérifiés alternatives](/en/reviews/av
 - [3 Yotpo alternatives: pricing and plans compared](/en/reviews/yotpo-alternatives/)
 - [Judge.me vs Loox](/en/reviews/judge-me-vs-loox/)
 - [Avis Vérifiés alternatives on Shopify](/en/reviews/avis-verifies-alternatives-shopify-pricing/)
+- [Customer reviews on WooCommerce: native, CusRev, Avis Garantis or Trustpilot?](/en/reviews/woocommerce-product-reviews-plugin-free-cusrev-guaranteed-reviews-trustpilot/)
