@@ -101,6 +101,7 @@ Shopify facture des frais de transaction supplémentaires quand tu n'utilises pa
 
 ## À lire aussi
 
+- [Vendre au Royaume-Uni, en Suisse ou aux États-Unis : frais des cartes étrangères et de la conversion de devises](/paiement/vendre-etranger-frais-cartes-conversion-devises-stripe-paypal-mollie-shopify/)
 - [Vendre en salon ou en pop-up : SumUp, Zettle, Square ou Stripe Terminal, quels frais en 2026 ?](/paiement/terminal-paiement-salon-marche-sumup-zettle-square-stripe/)
 - [Accepter Wero sur ta boutique en ligne : frais et prestataires compatibles (décembre 2026)](/paiement/accepter-wero-boutique-en-ligne-frais/)
 - [Les 5 meilleures solutions de paiement pour l'e-commerce en 2026](/paiement/meilleures-solutions-paiement-ecommerce/)
