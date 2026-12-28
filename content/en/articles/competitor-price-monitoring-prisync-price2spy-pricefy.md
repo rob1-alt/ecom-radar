@@ -134,3 +134,4 @@ All prices come from the vendors' official pages and the Shopify App Store, view
 - [Analyze a competitor's Shopify store in 30 minutes](/en/competitor-intel/analyze-competitor-shopify-store/)
 - [Google Shopping star ratings: how to get them](/en/reviews/google-shopping-star-ratings/)
 - [Monitoring what people say about your brand online: Google Alerts, Talkwalker, Awario, Brand24 or Mention?](/en/competitor-intel/brand-monitoring-online-store-google-alerts-brand24-mention-awario/)
+- [Get alerted when a competitor changes their site: Visualping, Distill, ChangeTower or PageCrawl?](/en/competitor-intel/competitor-website-change-alerts-visualping-distill-changetower-pagecrawl/)

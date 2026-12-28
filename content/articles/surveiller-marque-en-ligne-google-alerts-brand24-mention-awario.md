@@ -136,3 +136,4 @@ Tous les prix et fonctions viennent des pages officielles des éditeurs et de l'
 - [Surveiller les prix de ses concurrents : Prisync, Price2Spy, Pricefy ou Google Merchant Center ?](/veille/veille-prix-concurrents-prisync-price2spy-pricefy/)
 - [Voir les pubs de ses concurrents gratuitement : Meta, TikTok et Google](/veille/voir-publicites-concurrents-gratuit-meta-tiktok-google/)
 - [Meilleurs outils GEO pour l'e-commerce](/visibilite-ia/meilleurs-outils-geo-ecommerce/)
+- [Être alerté quand un concurrent change son site : Visualping, Distill, ChangeTower ou PageCrawl ?](/veille/alerte-changement-site-concurrent-visualping-distill-changetower-pagecrawl/)

@@ -136,3 +136,4 @@ All prices and features come from the vendors' official pages and Google's help 
 - [Monitoring competitor prices: Prisync, Price2Spy, Pricefy or Google Merchant Center?](/en/competitor-intel/competitor-price-monitoring-prisync-price2spy-pricefy/)
 - [See your competitors' ads for free: Meta, TikTok and Google](/en/competitor-intel/see-competitor-ads-free-meta-tiktok-google/)
 - [Best GEO tools for ecommerce](/en/ai-visibility/best-geo-tools-ecommerce/)
+- [Get alerted when a competitor changes their site: Visualping, Distill, ChangeTower or PageCrawl?](/en/competitor-intel/competitor-website-change-alerts-visualping-distill-changetower-pagecrawl/)
