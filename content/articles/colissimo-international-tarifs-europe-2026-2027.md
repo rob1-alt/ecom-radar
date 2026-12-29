@@ -111,6 +111,7 @@ Ce sont les prix d'un intermédiaire, pas une grille Mondial Relay, et le servic
 
 ## À lire aussi
 
+- [Vendre au Royaume-Uni et en Suisse depuis la France : TVA, douane et frais payés par ton client](/logistique/expedier-royaume-uni-suisse-tva-douane-boutique-en-ligne/)
 - [Colissimo en ligne ou contrat entreprise : lequel coûte le moins cher en 2026 ?](/logistique/colissimo-contrat-entreprise-vs-en-ligne-tarifs-2026/)
 - [Tarifs Colissimo 2026 pour une boutique en ligne](/logistique/tarifs-colissimo-boutique-en-ligne-2026/)
 - [Sendcloud vs Boxtal](/logistique/sendcloud-vs-boxtal/)

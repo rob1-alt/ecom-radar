@@ -104,6 +104,7 @@ N'oublie pas la livraison : vers l'Europe, compare les [tarifs Colissimo interna
 
 ## À lire aussi
 
+- [Vendre au Royaume-Uni et en Suisse depuis la France : TVA, douane et frais payés par ton client](/logistique/expedier-royaume-uni-suisse-tva-douane-boutique-en-ligne/)
 - [PayPlug, Stripe ou Mollie : quels frais pour une boutique française en 2026 ?](/paiement/payplug-vs-stripe-vs-mollie-frais/)
 - [Frais PayPal 2026 pour un e-commerçant : combien coûte vraiment une commande ?](/paiement/frais-paypal-ecommercant-2026/)
 - [Rembourser un client : combien de frais tu perds chez Stripe, PayPal, Mollie, PayPlug, Shopify Payments et Alma ?](/paiement/frais-remboursement-client-stripe-paypal-mollie-shopify/)

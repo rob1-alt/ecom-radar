@@ -111,6 +111,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   PageCrawl: { domain: "pagecrawl.io", url: "https://pagecrawl.io" },
   Price2Spy: { domain: "price2spy.com", url: "https://www.price2spy.com" },
   Shopify: { domain: "shopify.com", url: "https://www.shopify.com" },
+  "Royal Mail": { domain: "royalmail.com", url: "https://www.royalmail.com" },
+  "Poste suisse": { domain: "post.ch", url: "https://www.post.ch/fr" },
   Cloudflare: { domain: "cloudflare.com", url: "https://www.cloudflare.com" },
   "Google Search Console": { domain: "google.com", url: "https://search.google.com/search-console" },
   "Google Analytics": { domain: "analytics.google.com", url: "https://marketingplatform.google.com/about/analytics/" },

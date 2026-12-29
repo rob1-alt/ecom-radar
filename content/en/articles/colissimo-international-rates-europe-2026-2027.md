@@ -111,6 +111,7 @@ These are an intermediary's prices, not a Mondial Relay grid, and the service is
 
 ## Related reading
 
+- [Selling to the UK and Switzerland from France: VAT, customs and what your customer pays](/en/shipping/shipping-to-uk-switzerland-vat-customs-online-store/)
 - [Colissimo online or a business contract: which is cheaper in 2026?](/en/shipping/colissimo-business-contract-vs-online-rates-2026/)
 - [Colissimo rates 2026 for an online store](/en/shipping/colissimo-rates-online-store-2026/)
 - [Sendcloud vs Boxtal](/en/shipping/sendcloud-vs-boxtal/)

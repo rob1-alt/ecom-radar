@@ -106,6 +106,7 @@ Don't forget shipping: for Europe, compare [Colissimo international rates for 20
 
 ## Related reading
 
+- [Selling to the UK and Switzerland from France: VAT, customs and what your customer pays](/en/shipping/shipping-to-uk-switzerland-vat-customs-online-store/)
 - [PayPlug, Stripe or Mollie: what fees for a French online store in 2026?](/en/payments/payplug-vs-stripe-vs-mollie-fees/)
 - [PayPal fees in 2026 for an online store: what does an order really cost?](/en/payments/paypal-fees-ecommerce-merchants-2026/)
 - [Refunding a customer: what fees do you lose with Stripe, PayPal, Mollie, PayPlug, Shopify Payments and Alma?](/en/payments/refund-fees-stripe-paypal-mollie-shopify/)
