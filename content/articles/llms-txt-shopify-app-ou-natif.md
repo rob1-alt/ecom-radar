@@ -119,6 +119,7 @@ Pour voir comment tes concurrents s'y prennent, suis notre méthode pour [analys
 
 ## À lire aussi
 
+- [Données structurées sur Shopify : ton thème suffit-il ou faut-il une app de schema ?](/visibilite-ia/donnees-structurees-shopify-app-schema-ou-theme-natif/)
 - [Les meilleurs outils GEO pour l'e-commerce](/visibilite-ia/meilleurs-outils-geo-ecommerce/)
 - [Étoiles Google Shopping : comment les obtenir et combien ça coûte](/avis-clients/etoiles-google-shopping-avis-produits/)
 - [Robots IA et boutique en ligne : lesquels bloquer dans ton robots.txt ?](/visibilite-ia/robots-ia-boutique-en-ligne-gptbot-claudebot-bloquer/)

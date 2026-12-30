@@ -125,6 +125,12 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Ranxplorer: { domain: "ranxplorer.com", url: "https://ranxplorer.com" },
   "SE Ranking": { domain: "seranking.com", url: "https://seranking.com" },
   Ahrefs: { domain: "ahrefs.com", url: "https://ahrefs.com" },
+  "Webrex: SEO Schema": { domain: "apps.shopify.com", url: "https://apps.shopify.com/webrex-seo-schema" },
+  "Schema Plus for SEO": { domain: "apps.shopify.com", url: "https://apps.shopify.com/schema-plus" },
+  "Ilana's JSON-LD for SEO": { domain: "apps.shopify.com", url: "https://apps.shopify.com/json-ld-for-seo" },
+  "SEO Schema Pro": { domain: "apps.shopify.com", url: "https://apps.shopify.com/seo-schema-pro" },
+  "autoSchema": { domain: "apps.shopify.com", url: "https://apps.shopify.com/autoschema-google-structures" },
+  "Trusted Schema": { domain: "apps.shopify.com", url: "https://apps.shopify.com/trusted-schema" },
 };
 
 export function logoUrl(name: string) {
