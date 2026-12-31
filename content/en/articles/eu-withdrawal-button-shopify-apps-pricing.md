@@ -118,5 +118,6 @@ A withdrawal often ends in a product return: for the next step, read our compari
 
 ## Related reading
 
+- [Defective product in France: legal guarantee and the 6- or 12-month extension](/en/returns-support/legal-guarantee-conformity-defective-product-france-6-or-12-months-2026/)
 - [How to reduce your online store's return rate](/en/returns-support/reduce-ecommerce-return-rate/)
 - [Best Shopify returns apps](/en/returns-support/best-shopify-returns-apps/)

@@ -117,5 +117,6 @@ Une rétractation finit souvent en retour produit : pour la suite du parcours, l
 
 ## À lire aussi
 
+- [Produit défectueux : garantie légale et prolongation de 6 ou 12 mois](/retours-sav/garantie-legale-conformite-produit-defectueux-6-ou-12-mois-2026/)
 - [Comment réduire le taux de retour d'une boutique en ligne](/retours-sav/reduire-taux-de-retour/)
 - [Les meilleurs outils de gestion des retours Shopify](/retours-sav/meilleurs-outils-retours-shopify/)

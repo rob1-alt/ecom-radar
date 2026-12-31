@@ -146,6 +146,7 @@ Chronopost Pro lists Shop2Shop at €4.50 excl. VAT up to 1 kg, to a pickup poin
 
 ## Related reading
 
+- [Defective product in France: legal guarantee and the 6- or 12-month extension](/en/returns-support/legal-guarantee-conformity-defective-product-france-6-or-12-months-2026/)
 - [The best Shopify returns apps](/en/returns-support/best-shopify-returns-apps/)
 - [How to reduce your online store's return rate](/en/returns-support/reduce-ecommerce-return-rate/)
 - [Mondial Relay for business or Colissimo pickup points: which is cheaper?](/en/shipping/mondial-relay-business-vs-colissimo-pickup-point-rates-2026/)

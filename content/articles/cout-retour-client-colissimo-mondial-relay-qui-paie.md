@@ -146,6 +146,7 @@ Chronopost Pro affiche Shop2Shop à 4,50 € HT jusqu'à 1 kg, en relais, sur sa
 
 ## À lire aussi
 
+- [Produit défectueux : garantie légale et prolongation de 6 ou 12 mois](/retours-sav/garantie-legale-conformite-produit-defectueux-6-ou-12-mois-2026/)
 - [Les meilleurs outils de gestion des retours Shopify](/retours-sav/meilleurs-outils-retours-shopify/)
 - [Comment réduire le taux de retour d'une boutique en ligne](/retours-sav/reduire-taux-de-retour/)
 - [Mondial Relay pro ou Colissimo en point retrait : lequel coûte le moins cher ?](/logistique/mondial-relay-pro-vs-colissimo-point-retrait-tarifs-2026/)
