@@ -4,7 +4,7 @@ description: "A helpdesk built for Shopify or a general-purpose support platform
 category: retours-sav
 type: Face-à-face
 date: 2026-10-04
-updated: 2026-10-18
+updated: 2027-01-01
 readTime: 7
 tools: ["Gorgias", "Zendesk"]
 cited: [0, 0, 0, 0]
@@ -32,7 +32,7 @@ faq:
 | Free trial | 7 days | 14 days (Suite Professional) |
 | Channels | Email, chat, SMS, social, voice (voice and SMS as add-ons) | Email and ticketing from Support Team; messaging, chat and telephony from Suite Team |
 
-Pricing checked on the [Gorgias Shopify App Store listing](https://apps.shopify.com/helpdesk), the [Gorgias pricing page](https://www.gorgias.com/pricing), the [Zendesk pricing page](https://www.zendesk.com/pricing/) and the [Zendesk Shopify App Store listing](https://apps.shopify.com/zendesk) on Oct 18, 2026, in US dollars.
+Pricing checked on the [Gorgias Shopify App Store listing](https://apps.shopify.com/helpdesk), the [Gorgias pricing page](https://www.gorgias.com/pricing), the [Zendesk pricing page](https://www.zendesk.com/pricing/) and the [Zendesk Shopify App Store listing](https://apps.shopify.com/zendesk) on Jan 1, 2027, in US dollars.
 
 ## Pricing in detail
 
@@ -50,7 +50,9 @@ Pricing checked on the [Gorgias Shopify App Store listing](https://apps.shopify.
 | Suite Professional | $115 | $149 |
 | Suite Enterprise + Copilot | Custom quote | Custom quote |
 
-Pricing checked on the [Gorgias Shopify App Store listing](https://apps.shopify.com/helpdesk) and the [Zendesk pricing page](https://www.zendesk.com/pricing/) on Oct 18, 2026.
+Pricing checked on the [Gorgias Shopify App Store listing](https://apps.shopify.com/helpdesk) and the [Zendesk pricing page](https://www.zendesk.com/pricing/) on Jan 1, 2027.
+
+Prices rechecked on Jan 1, 2027: no change since the Oct 18, 2026 check.
 
 ## The math at your volume
 

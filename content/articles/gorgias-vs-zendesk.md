@@ -4,7 +4,7 @@ description: "Helpdesk pensé pour Shopify ou plateforme de support généralist
 category: retours-sav
 type: Face-à-face
 date: 2026-10-04
-updated: 2026-10-18
+updated: 2027-01-01
 readTime: 7
 tools: ["Gorgias", "Zendesk"]
 cited: [0, 0, 0, 0]
@@ -30,7 +30,7 @@ faq:
 | Essai gratuit | 7 jours | 14 jours (Suite Professional) |
 | Canaux | Email, chat, SMS, réseaux sociaux, voix (voix et SMS en option) | Email et tickets dès Support Team ; messagerie, chat et téléphonie dès Suite Team |
 
-Tarifs relevés sur la [fiche Shopify App Store de Gorgias](https://apps.shopify.com/helpdesk), la [page tarifs de Gorgias](https://www.gorgias.com/pricing), la [page tarifs de Zendesk](https://www.zendesk.com/pricing/) et la [fiche Shopify App Store de Zendesk](https://apps.shopify.com/zendesk) le 18 octobre 2026, en dollars.
+Tarifs relevés sur la [fiche Shopify App Store de Gorgias](https://apps.shopify.com/helpdesk), la [page tarifs de Gorgias](https://www.gorgias.com/pricing), la [page tarifs de Zendesk](https://www.zendesk.com/pricing/) et la [fiche Shopify App Store de Zendesk](https://apps.shopify.com/zendesk) le 1er janvier 2027, en dollars.
 
 ## Les prix en détail
 
@@ -48,7 +48,9 @@ Tarifs relevés sur la [fiche Shopify App Store de Gorgias](https://apps.shopify
 | Suite Professional | 115 $ | 149 $ |
 | Suite Enterprise + Copilot | Sur devis | Sur devis |
 
-Tarifs relevés sur la [fiche Shopify App Store de Gorgias](https://apps.shopify.com/helpdesk) et la [page tarifs de Zendesk](https://www.zendesk.com/pricing/) le 18 octobre 2026.
+Tarifs relevés sur la [fiche Shopify App Store de Gorgias](https://apps.shopify.com/helpdesk) et la [page tarifs de Zendesk](https://www.zendesk.com/pricing/) le 1er janvier 2027.
+
+Prix revérifiés le 1er janvier 2027 : aucun changement par rapport au relevé du 18 octobre 2026.
 
 ## Le calcul à ton volume
 
