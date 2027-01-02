@@ -98,6 +98,7 @@ If SMS matters to your strategy, see our comparison of [SMS marketing costs in F
 
 ## Related reading
 
+- [Cheap email marketing for a small store: Brevo, MailerLite, Sender, Shopify, Klaviyo and Mailchimp pricing from 500 to 5,000 contacts](/en/email-marketing/cheap-email-marketing-small-store-cost-500-5000-contacts-brevo-mailerlite-sender/)
 - [The 5 best email marketing tools for Shopify in 2026](/en/email-marketing/best-shopify-email-marketing-tools/)
 - [Brevo pricing, plans and limits in 2026 for e-commerce](/en/email-marketing/brevo-pricing-plans-ecommerce/)
 - [SMS marketing to France: how Brevo, Klaviyo and Omnisend bill it (2026)](/en/email-marketing/sms-marketing-cost-france-brevo-klaviyo-omnisend/)

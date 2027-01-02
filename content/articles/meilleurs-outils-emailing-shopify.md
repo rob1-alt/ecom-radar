@@ -81,6 +81,7 @@ Compare les plans gratuits. **Klaviyo**, **Omnisend** et **Mailchimp** s'arrête
 
 ## À lire aussi
 
+- [Emailing pas cher pour petite boutique : le prix de Brevo, MailerLite, Sender, Shopify, Klaviyo et Mailchimp de 500 à 5 000 contacts](/emailing/emailing-pas-cher-petite-boutique-prix-500-5000-contacts-brevo-mailerlite-sender/)
 - [Klaviyo vs Brevo : lequel choisir pour un e-commerce ?](/emailing/klaviyo-vs-brevo/)
 - [Combien coûte vraiment Klaviyo à 25 000 contacts ?](/emailing/cout-klaviyo-25000-contacts/)
 - [4 alternatives à Klaviyo : prix et modèles de facturation](/emailing/alternatives-klaviyo/)

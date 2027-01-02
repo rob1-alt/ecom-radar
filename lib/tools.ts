@@ -45,6 +45,8 @@ export const TOOLS: Record<string, { domain: string; url: string }> = {
   Splio: { domain: "splio.com", url: "https://splio.com" },
   Twilio: { domain: "twilio.com", url: "https://www.twilio.com/fr-fr/whatsapp/pricing" },
   Mailchimp: { domain: "mailchimp.com", url: "https://mailchimp.com" },
+  MailerLite: { domain: "mailerlite.com", url: "https://www.mailerlite.com" },
+  Sender: { domain: "sender.net", url: "https://www.sender.net" },
   Gorgias: { domain: "gorgias.com", url: "https://www.gorgias.com" },
   Loop: { domain: "loopreturns.com", url: "https://www.loopreturns.com" },
   ReturnGO: { domain: "returngo.ai", url: "https://returngo.ai" },
